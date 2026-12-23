@@ -30,7 +30,9 @@
           "severity": "Medium"
         }
       ],
-      "vendor_advisory_url": "https://www.ec-cube.net/info/weakness/20261130/index.php"
+      "vendor_advisory_url": "https://www.ec-cube.net/info/weakness/20261130/index.php",
+      "url": "https://advisories.yamadam.jp/advisories/2026-002.html",
+      "url_ja": "https://advisories.yamadam.jp/advisories/2026-002.ja.html"
     },
     {
       "id": "2026-001",
@@ -60,7 +62,9 @@
           "severity": "Medium"
         }
       ],
-      "vendor_advisory_url": "https://www.hinemos.info/hinemos-vulnerability-20261216"
+      "vendor_advisory_url": "https://www.hinemos.info/hinemos-vulnerability-20261216",
+      "url": "https://advisories.yamadam.jp/advisories/2026-001.html",
+      "url_ja": "https://advisories.yamadam.jp/advisories/2026-001.ja.html"
     }
   ],
   "undisclosed_count": 50

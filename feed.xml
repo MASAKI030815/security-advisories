@@ -9,7 +9,7 @@
 <entry>
 <title>Authentication bypass in EC-CUBE 3 series</title>
 <id>https://advisories.yamadam.jp/#2026-002</id>
-<link rel="alternate" type="text/html" href="https://www.ec-cube.net/info/weakness/20261130/index.php"/>
+<link rel="alternate" type="text/html" href="https://advisories.yamadam.jp/advisories/2026-002.html"/>
 <published>2026-12-23T00:00:00+09:00</published>
 <updated>2026-12-23T00:00:00+09:00</updated>
 <summary>EC-CUBE 3 series / EC-CUBE CO.,LTD. / CVE-2026-154041 / JVN#03446866 / CVSS v4.0 8.3 High / CVSS v3.0 6.5 Medium</summary>
@@ -17,7 +17,7 @@
 <entry>
 <title>Improper authentication in Hinemos</title>
 <id>https://advisories.yamadam.jp/#2026-001</id>
-<link rel="alternate" type="text/html" href="https://www.hinemos.info/hinemos-vulnerability-20261216"/>
+<link rel="alternate" type="text/html" href="https://advisories.yamadam.jp/advisories/2026-001.html"/>
 <published>2026-12-16T00:00:00+09:00</published>
 <updated>2026-12-16T00:00:00+09:00</updated>
 <summary>Hinemos / NTT DATA INTELLILINK Corporation / CVE-2026-142765 / JVN#11272932 / CVSS v4.0 8.2 High / CVSS v3.0 5.9 Medium</summary>
