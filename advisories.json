@@ -1,0 +1,67 @@
+{
+  "format_version": "3",
+  "site": "https://advisories.yamadam.jp/",
+  "advisories": [
+    {
+      "id": "2026-002",
+      "published": "2026-12-23",
+      "title": "Authentication bypass in EC-CUBE 3 series",
+      "cve": [
+        {
+          "id": "CVE-2026-154041",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-154041"
+        }
+      ],
+      "jvn": {
+        "id": "JVN#03446866",
+        "url": "https://jvn.jp/en/jp/JVN03446866/"
+      },
+      "product": "EC-CUBE 3 series",
+      "vendor": "EC-CUBE CO.,LTD.",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.3,
+          "severity": "High"
+        },
+        {
+          "version": "3.0",
+          "score": 6.5,
+          "severity": "Medium"
+        }
+      ],
+      "vendor_advisory_url": "https://www.ec-cube.net/info/weakness/20261130/index.php"
+    },
+    {
+      "id": "2026-001",
+      "published": "2026-12-16",
+      "title": "Improper authentication in Hinemos",
+      "cve": [
+        {
+          "id": "CVE-2026-142765",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-142765"
+        }
+      ],
+      "jvn": {
+        "id": "JVN#11272932",
+        "url": "https://jvn.jp/en/jp/JVN11272932/"
+      },
+      "product": "Hinemos",
+      "vendor": "NTT DATA INTELLILINK Corporation",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.2,
+          "severity": "High"
+        },
+        {
+          "version": "3.0",
+          "score": 5.9,
+          "severity": "Medium"
+        }
+      ],
+      "vendor_advisory_url": "https://www.hinemos.info/hinemos-vulnerability-20261216"
+    }
+  ],
+  "undisclosed_count": 50
+}
