@@ -19,6 +19,7 @@ table.list td.title{white-space:normal;width:100%;min-width:12rem;font-weight:60
 table.list td.id,table.list td.date{font-variant-numeric:tabular-nums}
 table.list td.date{color:var(--muted)}
 table.list tr.undisclosed td{color:var(--muted)}
+table.list tr.undisclosed td::before{content:"***"}
 .badge{display:inline-block;border:1px solid currentColor;border-left-width:.4rem;border-radius:3px;
 padding:0 .5rem;font-size:.95em;font-weight:600;line-height:1.7;white-space:nowrap;background:var(--bg);margin:0 .3rem 0 0}
 .badge:last-child{margin-right:0}
