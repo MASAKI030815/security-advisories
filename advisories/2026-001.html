@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Improper authentication in Hinemos - Security Advisories</title>
+<meta name="description" content="Hinemos is missing authentication for a critical function.">
+<link rel="canonical" href="https://advisories.yamadam.jp/advisories/2026-001.html">
+<link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/advisories/2026-001.html">
+<link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/advisories/2026-001.ja.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Improper authentication in Hinemos">
+<meta property="og:description" content="Hinemos is missing authentication for a critical function.">
+<meta property="og:url" content="https://advisories.yamadam.jp/advisories/2026-001.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main class="detail">
+<div class="head"><p class="back"><a href="../">&#8592; Security Advisories</a></p><nav class="lang"><span aria-current="page">English</span> <a href="2026-001.ja.html" lang="ja" hreflang="ja">日本語</a></nav></div>
+<h1>Improper authentication in Hinemos</h1>
+<p><span class="badge sev-high"><span class="ver">v4.0</span> 8.2 High</span><span class="badge sev-medium"><span class="ver">v3.0</span> 5.9 Medium</span></p>
+<dl class="facts">
+<dt>Number</dt><dd>2026-001 / <a href="https://www.cve.org/CVERecord?id=CVE-2026-142765" rel="noopener noreferrer">CVE-2026-142765</a> / <a href="https://jvn.jp/en/jp/JVN11272932/" rel="noopener noreferrer">JVN#11272932</a></dd>
+<dt>Product</dt><dd>Hinemos</dd>
+<dt>Vendor</dt><dd>NTT DATA INTELLILINK Corporation</dd>
+<dt>Affected versions</dt><dd><ul class="plain"><li>Hinemos ver.7.2.0</li><li>Hinemos ver.7.1.0 through 7.1.2</li><li>Hinemos ver.7.0.0 through 7.0.4</li></ul></dd>
+<dt>Fix</dt><dd>The vendor released fixes on 2026-12-16: cumulative patches for users with a maintenance contract, and fixed source code for users of the OSS edition. See the vendor advisory for the applicable versions.</dd>
+<dt>Weakness</dt><dd>CWE-306 (Missing Authentication for Critical Functionality)</dd>
+<dt>Published</dt><dd>2026-12-16</dd>
+<dt>Last updated</dt><dd>2026-12-16</dd>
+</dl>
+<h2>Summary</h2><p>Hinemos is missing authentication for a critical function.</p>
+<h2>Impact</h2><p>A remote unauthenticated attacker who can reach the server running the product over the network may obtain the repository registration information of managed nodes.</p>
+<h2>Solution</h2><p>Apply the fix according to the information provided by the vendor. Until the fix is applied, use a firewall or similar means to restrict the IP addresses that can reach the server running Hinemos Manager to those required for operation.</p>
+<h2>CVSS</h2><div class="vec"><span class="badge sev-high"><span class="ver">v4.0</span> 8.2 High</span><span class="mono">CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</span> <span class="muted small">(source: JVN)</span></div><div class="vec"><span class="badge sev-medium"><span class="ver">v3.0</span> 5.9 Medium</span><span class="mono">CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N</span> <span class="muted small">(source: JVN)</span></div>
+<h2>Timeline</h2><table class="tl"><tr><td class="date">2026-11-29</td><td>Reported to IPA</td></tr><tr><td class="date">2026-12-16</td><td>Published on JVN</td></tr></table>
+<h2>References</h2><ul class="refs"><li><a href="https://jvn.jp/jp/JVN11272932/" rel="noopener noreferrer">JVN#11272932 (Japanese)</a></li><li><a href="https://jvn.jp/en/jp/JVN11272932/" rel="noopener noreferrer">JVN#11272932</a></li><li><a href="https://www.cve.org/CVERecord?id=CVE-2026-142765" rel="noopener noreferrer">CVE-2026-142765</a></li><li><a href="https://www.hinemos.info/hinemos-vulnerability-20261216" rel="noopener noreferrer">Vendor advisory (Japanese)</a></li></ul>
+<h2>Credit</h2><p>Masaki Yamada<br><span class="muted small">Reported jointly with another reporter, as acknowledged on JVN.</span></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hinemos における認証不備の脆弱性 - Security Advisories</title>
+<meta name="description" content="Hinemos には、重要な機能に対する認証が欠けている脆弱性があります。">
+<link rel="canonical" href="https://advisories.yamadam.jp/advisories/2026-001.ja.html">
+<link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/advisories/2026-001.ja.html">
+<link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/advisories/2026-001.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hinemos における認証不備の脆弱性">
+<meta property="og:description" content="Hinemos には、重要な機能に対する認証が欠けている脆弱性があります。">
+<meta property="og:url" content="https://advisories.yamadam.jp/advisories/2026-001.ja.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main class="detail">
+<div class="head"><p class="back"><a href="../">&#8592; Security Advisories</a></p><nav class="lang"><a href="2026-001.html" lang="en" hreflang="en">English</a> <span aria-current="page">日本語</span></nav></div>
+<h1>Hinemos における認証不備の脆弱性</h1>
+<p><span class="badge sev-high"><span class="ver">v4.0</span> 8.2 High</span><span class="badge sev-medium"><span class="ver">v3.0</span> 5.9 Medium</span></p>
+<dl class="facts">
+<dt>番号</dt><dd>2026-001 / <a href="https://www.cve.org/CVERecord?id=CVE-2026-142765" rel="noopener noreferrer">CVE-2026-142765</a> / <a href="https://jvn.jp/jp/JVN11272932/" rel="noopener noreferrer">JVN#11272932</a></dd>
+<dt>製品</dt><dd>Hinemos</dd>
+<dt>開発元</dt><dd>株式会社NTTデータ先端技術</dd>
+<dt>影響を受ける版</dt><dd><ul class="plain"><li>Hinemos ver.7.2.0</li><li>Hinemos ver.7.1.0 から 7.1.2 まで</li><li>Hinemos ver.7.0.0 から 7.0.4 まで</li></ul></dd>
+<dt>修正</dt><dd>開発元が 2026-12-16 に修正を提供しています。保守契約の利用者には累積パッチ、OSS 版の利用者には修正済みのソースコードです。対象の版は開発元の告知を参照してください。</dd>
+<dt>脆弱性の種類</dt><dd>CWE-306 (重要な機能に対する認証の欠如)</dd>
+<dt>公表日</dt><dd>2026-12-16</dd>
+<dt>最終更新日</dt><dd>2026-12-16</dd>
+</dl>
+<h2>概要</h2><p>Hinemos には、重要な機能に対する認証が欠けている脆弱性があります。</p>
+<h2>想定される影響</h2><p>製品が動作するサーバにネットワーク経由で接続できる、認証されていない遠隔の第三者に、管理対象ノードのリポジトリ登録情報を取得されるおそれがあります。</p>
+<h2>対策</h2><p>開発元の情報に従って、修正を適用してください。すぐに適用できない場合は、ファイアウォールなどで、Hinemos マネージャが動作するサーバに接続できる IP アドレスを、運用に必要なものに限定してください。</p>
+<h2>CVSS</h2><div class="vec"><span class="badge sev-high"><span class="ver">v4.0</span> 8.2 High</span><span class="mono">CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</span> <span class="muted small">(出典: JVN)</span></div><div class="vec"><span class="badge sev-medium"><span class="ver">v3.0</span> 5.9 Medium</span><span class="mono">CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N</span> <span class="muted small">(出典: JVN)</span></div>
+<h2>経緯</h2><table class="tl"><tr><td class="date">2026-11-29</td><td>IPA へ届出</td></tr><tr><td class="date">2026-12-16</td><td>JVN で公表</td></tr></table>
+<h2>参考情報</h2><ul class="refs"><li><a href="https://jvn.jp/jp/JVN11272932/" rel="noopener noreferrer">JVN#11272932</a></li><li><a href="https://jvn.jp/en/jp/JVN11272932/" rel="noopener noreferrer">JVN#11272932（英語）</a></li><li><a href="https://www.cve.org/CVERecord?id=CVE-2026-142765" rel="noopener noreferrer">CVE-2026-142765</a></li><li><a href="https://www.hinemos.info/hinemos-vulnerability-20261216" rel="noopener noreferrer">開発元の告知</a></li></ul>
+<h2>クレジット</h2><p>Masaki Yamada<br><span class="muted small">JVN の記載のとおり、連名での報告です。</span></p>
+</main>
+</body>
+</html>

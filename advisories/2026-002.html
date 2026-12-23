@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Authentication bypass in EC-CUBE 3 series - Security Advisories</title>
+<meta name="description" content="EC-CUBE 3 series allows authentication to be bypassed through an alternate path.">
+<link rel="canonical" href="https://advisories.yamadam.jp/advisories/2026-002.html">
+<link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/advisories/2026-002.html">
+<link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/advisories/2026-002.ja.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Authentication bypass in EC-CUBE 3 series">
+<meta property="og:description" content="EC-CUBE 3 series allows authentication to be bypassed through an alternate path.">
+<meta property="og:url" content="https://advisories.yamadam.jp/advisories/2026-002.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main class="detail">
+<div class="head"><p class="back"><a href="../">&#8592; Security Advisories</a></p><nav class="lang"><span aria-current="page">English</span> <a href="2026-002.ja.html" lang="ja" hreflang="ja">日本語</a></nav></div>
+<h1>Authentication bypass in EC-CUBE 3 series</h1>
+<p><span class="badge sev-high"><span class="ver">v4.0</span> 8.3 High</span><span class="badge sev-medium"><span class="ver">v3.0</span> 6.5 Medium</span></p>
+<dl class="facts">
+<dt>Number</dt><dd>2026-002 / <a href="https://www.cve.org/CVERecord?id=CVE-2026-154041" rel="noopener noreferrer">CVE-2026-154041</a> / <a href="https://jvn.jp/en/jp/JVN03446866/" rel="noopener noreferrer">JVN#03446866</a></dd>
+<dt>Product</dt><dd>EC-CUBE 3 series</dd>
+<dt>Vendor</dt><dd>EC-CUBE CO.,LTD.</dd>
+<dt>Affected versions</dt><dd><ul class="plain"><li>EC-CUBE 3.0.2 to 3.0.18-p7</li></ul></dd>
+<dt>Fix</dt><dd>The vendor provides a patch. See the vendor advisory for how to apply it.</dd>
+<dt>Weakness</dt><dd>CWE-288 (Authentication Bypass Using an Alternate Path or Channel)</dd>
+<dt>Published</dt><dd>2026-12-23</dd>
+<dt>Last updated</dt><dd>2026-12-23</dd>
+</dl>
+<h2>Summary</h2><p>EC-CUBE 3 series allows authentication to be bypassed through an alternate path.</p>
+<h2>Impact</h2><p>A remote attacker may operate functions of the administrative page without authentication, and view or alter data.</p>
+<h2>Solution</h2><p>Apply the patch according to the information provided by the vendor.</p>
+<h2>CVSS</h2><div class="vec"><span class="badge sev-high"><span class="ver">v4.0</span> 8.3 High</span><span class="mono">CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N</span> <span class="muted small">(source: JVN)</span></div><div class="vec"><span class="badge sev-medium"><span class="ver">v3.0</span> 6.5 Medium</span><span class="mono">CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:N</span> <span class="muted small">(source: JVN)</span></div>
+<h2>Timeline</h2><table class="tl"><tr><td class="date">2026-11-29</td><td>Reported to IPA</td></tr><tr><td class="date">2026-12-23</td><td>Published on JVN</td></tr></table>
+<h2>References</h2><ul class="refs"><li><a href="https://jvn.jp/jp/JVN03446866/" rel="noopener noreferrer">JVN#03446866 (Japanese)</a></li><li><a href="https://jvn.jp/en/jp/JVN03446866/" rel="noopener noreferrer">JVN#03446866</a></li><li><a href="https://www.cve.org/CVERecord?id=CVE-2026-154041" rel="noopener noreferrer">CVE-2026-154041</a></li><li><a href="https://www.ec-cube.net/info/weakness/20261130/index.php" rel="noopener noreferrer">Vendor advisory (Japanese)</a></li></ul>
+<h2>Credit</h2><p>Masaki Yamada<br><span class="muted small">As acknowledged on JVN, the developer also reported this issue to JPCERT/CC around the same time.</span></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EC-CUBE 3 系における認証回避の脆弱性 - Security Advisories</title>
+<meta name="description" content="EC-CUBE 3 系には、代替の経路を使って認証を回避できる脆弱性があります。">
+<link rel="canonical" href="https://advisories.yamadam.jp/advisories/2026-002.ja.html">
+<link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/advisories/2026-002.ja.html">
+<link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/advisories/2026-002.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="EC-CUBE 3 系における認証回避の脆弱性">
+<meta property="og:description" content="EC-CUBE 3 系には、代替の経路を使って認証を回避できる脆弱性があります。">
+<meta property="og:url" content="https://advisories.yamadam.jp/advisories/2026-002.ja.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main class="detail">
+<div class="head"><p class="back"><a href="../">&#8592; Security Advisories</a></p><nav class="lang"><a href="2026-002.html" lang="en" hreflang="en">English</a> <span aria-current="page">日本語</span></nav></div>
+<h1>EC-CUBE 3 系における認証回避の脆弱性</h1>
+<p><span class="badge sev-high"><span class="ver">v4.0</span> 8.3 High</span><span class="badge sev-medium"><span class="ver">v3.0</span> 6.5 Medium</span></p>
+<dl class="facts">
+<dt>番号</dt><dd>2026-002 / <a href="https://www.cve.org/CVERecord?id=CVE-2026-154041" rel="noopener noreferrer">CVE-2026-154041</a> / <a href="https://jvn.jp/jp/JVN03446866/" rel="noopener noreferrer">JVN#03446866</a></dd>
+<dt>製品</dt><dd>EC-CUBE 3 系</dd>
+<dt>開発元</dt><dd>株式会社イーシーキューブ</dd>
+<dt>影響を受ける版</dt><dd><ul class="plain"><li>EC-CUBE 3.0.2 から 3.0.18-p7 まで</li></ul></dd>
+<dt>修正</dt><dd>開発元が修正ファイルを提供しています。適用の方法は開発元の告知を参照してください。</dd>
+<dt>脆弱性の種類</dt><dd>CWE-288 (代替パスまたはチャネルを使用した認証回避)</dd>
+<dt>公表日</dt><dd>2026-12-23</dd>
+<dt>最終更新日</dt><dd>2026-12-23</dd>
+</dl>
+<h2>概要</h2><p>EC-CUBE 3 系には、代替の経路を使って認証を回避できる脆弱性があります。</p>
+<h2>想定される影響</h2><p>遠隔の第三者に、認証なしで管理画面の機能を操作され、データを閲覧または改ざんされるおそれがあります。</p>
+<h2>対策</h2><p>開発元の情報に従って、修正ファイルを適用してください。</p>
+<h2>CVSS</h2><div class="vec"><span class="badge sev-high"><span class="ver">v4.0</span> 8.3 High</span><span class="mono">CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N</span> <span class="muted small">(出典: JVN)</span></div><div class="vec"><span class="badge sev-medium"><span class="ver">v3.0</span> 6.5 Medium</span><span class="mono">CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:N</span> <span class="muted small">(出典: JVN)</span></div>
+<h2>経緯</h2><table class="tl"><tr><td class="date">2026-11-29</td><td>IPA へ届出</td></tr><tr><td class="date">2026-12-23</td><td>JVN で公表</td></tr></table>
+<h2>参考情報</h2><ul class="refs"><li><a href="https://jvn.jp/jp/JVN03446866/" rel="noopener noreferrer">JVN#03446866</a></li><li><a href="https://jvn.jp/en/jp/JVN03446866/" rel="noopener noreferrer">JVN#03446866（英語）</a></li><li><a href="https://www.cve.org/CVERecord?id=CVE-2026-154041" rel="noopener noreferrer">CVE-2026-154041</a></li><li><a href="https://www.ec-cube.net/info/weakness/20261130/index.php" rel="noopener noreferrer">開発元の告知</a></li></ul>
+<h2>クレジット</h2><p>Masaki Yamada<br><span class="muted small">JVN の記載のとおり、開発者も同じ時期に JPCERT/CC へ報告しています。</span></p>
+</main>
+</body>
+</html>
