@@ -42,8 +42,7 @@ table.list th:nth-child(7),table.list td:nth-child(7){display:none}
 .badge{display:block;margin:0 0 .15rem;padding:0 .3rem;border-left-width:.25rem;line-height:1.5}.badge:last-child{margin-bottom:0}}
 @media (max-width:480px){main{padding:.7rem .4rem 1.5rem}table.list{font-size:.6rem}table.list th{font-size:.56rem}
 table.list td,table.list th{padding:.3rem .15rem}table.list td.title{min-width:3.6rem}
-.badge{padding:0 .2rem;border-left-width:.2rem}
-table.list th:nth-child(1),table.list td:nth-child(1){display:none}}
+.badge{padding:0 .2rem;border-left-width:.2rem}}
 main.detail{max-width:60rem}
 .back{font-size:.9rem;margin:0}
 nav.lang span{font-weight:600}
