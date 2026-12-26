@@ -5,7 +5,7 @@
 <link rel="self" type="application/atom+xml" href="https://advisories.yamadam.jp/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://advisories.yamadam.jp/"/>
 <updated>2026-12-23T00:00:00+09:00</updated>
-<author><name>Security Advisories</name></author>
+<author><name>Masaki Yamada (山田 正樹)</name></author>
 <entry>
 <title>Authentication bypass in EC-CUBE 3 series</title>
 <id>https://advisories.yamadam.jp/#2026-002</id>
