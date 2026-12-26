@@ -1,8 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://advisories.yamadam.jp/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://advisories.yamadam.jp/advisories/2026-002.html</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://advisories.yamadam.jp/advisories/2026-002.ja.html</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://advisories.yamadam.jp/advisories/2026-001.html</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://advisories.yamadam.jp/advisories/2026-001.ja.html</loc><lastmod>2026-12-16</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://advisories.yamadam.jp/</loc><lastmod>2026-12-23</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/index.ja.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://advisories.yamadam.jp/"/></url>
+<url><loc>https://advisories.yamadam.jp/index.ja.html</loc><lastmod>2026-12-23</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/index.ja.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://advisories.yamadam.jp/"/></url>
+<url><loc>https://advisories.yamadam.jp/about.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/about.html"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/about.ja.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://advisories.yamadam.jp/about.html"/></url>
+<url><loc>https://advisories.yamadam.jp/about.ja.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/about.html"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/about.ja.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://advisories.yamadam.jp/about.html"/></url>
+<url><loc>https://advisories.yamadam.jp/advisories/2026-002.html</loc><lastmod>2026-12-23</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/advisories/2026-002.html"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/advisories/2026-002.ja.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://advisories.yamadam.jp/advisories/2026-002.html"/></url>
+<url><loc>https://advisories.yamadam.jp/advisories/2026-002.ja.html</loc><lastmod>2026-12-23</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/advisories/2026-002.html"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/advisories/2026-002.ja.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://advisories.yamadam.jp/advisories/2026-002.html"/></url>
+<url><loc>https://advisories.yamadam.jp/advisories/2026-001.html</loc><lastmod>2026-12-16</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/advisories/2026-001.html"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/advisories/2026-001.ja.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://advisories.yamadam.jp/advisories/2026-001.html"/></url>
+<url><loc>https://advisories.yamadam.jp/advisories/2026-001.ja.html</loc><lastmod>2026-12-16</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://advisories.yamadam.jp/advisories/2026-001.html"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://advisories.yamadam.jp/advisories/2026-001.ja.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://advisories.yamadam.jp/advisories/2026-001.html"/></url>
 </urlset>
